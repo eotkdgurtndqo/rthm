@@ -59,9 +59,12 @@ GAME_HTML = """<!DOCTYPE html>
     <style>
       * {
         box-sizing: border-box;
+        touch-action: manipulation;
+      }
+
+      .touch-btn, canvas {
         user-select: none;
         -webkit-user-select: none;
-        touch-action: manipulation;
       }
 
       body {
@@ -250,7 +253,7 @@ GAME_HTML = """<!DOCTYPE html>
         <!-- Center Combo Display -->
         <div
           id="combo-overlay"
-          class="pointer-events-none absolute top-[26%] left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 text-center opacity-0 transition-opacity duration-150"
+          class="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 text-center opacity-0 transition-opacity duration-150"
         >
           <div id="combo-count" class="font-orbitron text-5xl sm:text-6xl font-black text-white drop-shadow-[0_0_16px_rgba(6,182,212,0.8)]">
             0
@@ -279,7 +282,7 @@ GAME_HTML = """<!DOCTYPE html>
         <!-- Floating Judgment Popup -->
         <div
           id="judgment-overlay"
-          class="pointer-events-none absolute top-[45%] left-1/2 -translate-x-1/2 z-10 font-orbitron text-xl sm:text-2xl font-black tracking-wider opacity-0"
+          class="pointer-events-none absolute top-[62%] left-1/2 -translate-x-1/2 z-10 font-orbitron text-xl sm:text-2xl font-black tracking-wider opacity-0"
         >
           PERFECT
         </div>
@@ -1753,7 +1756,6 @@ GAME_HTML = """<!DOCTYPE html>
               applyJudgment("PERFECT", l, true);
             }
           }
-
           // Spawn, Position & Despawn Notes
           for (let i = 0; i < notes.length; i++) {
             const n = notes[i];
@@ -1981,4 +1983,7 @@ GAME_HTML = """<!DOCTYPE html>
 # ==========================================
 # 3. RENDER THE FULLSCREEN GAME IN STREAMLIT
 # ==========================================
+with st.expander("📋 전체 소스코드 보기 / 복사하기 (클릭)", expanded=False):
+    st.code(open(__file__, encoding="utf-8").read(), language="python")
+
 components.html(GAME_HTML, height=900, scrolling=False)
