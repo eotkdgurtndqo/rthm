@@ -791,12 +791,12 @@ GAME_HTML = """<!DOCTYPE html>
       let shockwaves3D = [];
       let ambientGlowLight;
 
-      const TRACK_WIDTH = 6.6;
+      const TRACK_WIDTH = 11.2;
       const LANE_WIDTH_3D = TRACK_WIDTH / 4;
       const HIT_Z = 8.35;
       const SPAWN_Z = -46.0;
       const DESPAWN_Z = 10.8;
-      const LANE_X_3D = [-2.475, -0.825, 0.825, 2.475];
+      const LANE_X_3D = [-4.2, -1.4, 1.4, 4.2];
 
       function initThreeScene() {
         const container = document.getElementById("three-container");
