@@ -295,10 +295,10 @@ GAME_HTML = """<!DOCTYPE html>
             W
           </button>
           <button id="btn-2" class="touch-btn w-full h-16 sm:h-20 rounded-2xl bg-slate-900 border-2 border-emerald-500/70 text-emerald-400 shadow-[0_0_16px_rgba(16,185,129,0.35)] font-orbitron font-black text-2xl sm:text-3xl flex items-center justify-center transition-transform">
-            E
+            O
           </button>
           <button id="btn-3" class="touch-btn w-full h-16 sm:h-20 rounded-2xl bg-slate-900 border-2 border-amber-500/70 text-amber-400 shadow-[0_0_16px_rgba(245,158,11,0.35)] font-orbitron font-black text-2xl sm:text-3xl flex items-center justify-center transition-transform">
-            R
+            P
           </button>
         </div>
       </div>
@@ -315,7 +315,7 @@ GAME_HTML = """<!DOCTYPE html>
               NEON BEAT
             </h1>
             <p class="text-xs text-slate-400 mt-1">
-              키보드 <span class="text-cyan-300 font-bold">Q · W · E · R</span> 또는 하단 터치 건반으로 연주하세요
+              키보드 <span class="text-cyan-300 font-bold">Q · W · O · P</span> 또는 하단 터치 건반으로 연주하세요
             </p>
           </div>
 
@@ -597,7 +597,7 @@ GAME_HTML = """<!DOCTYPE html>
 
       const LANE_COLORS_HEX = [0x06b6d4, 0xec4899, 0x10b981, 0xf59e0b];
       const LANE_COLORS_CSS = ["#06b6d4", "#ec4899", "#10b981", "#f59e0b"];
-      const KEY_MAP = { KeyQ: 0, KeyW: 1, KeyE: 2, KeyR: 3 };
+      const KEY_MAP = { KeyQ: 0, KeyW: 1, KeyO: 2, KeyP: 3 };
 
       // ==========================================
       // 2. GAME STATE & PERSISTENT S-RANK STORAGE
