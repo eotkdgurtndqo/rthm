@@ -144,10 +144,10 @@ GAME_HTML = """<!DOCTYPE html>
 
       @keyframes comboPulse {
         0% {
-          transform: translate(-50%, -50%) scale(1.22);
+          transform: scale(1.22);
         }
         100% {
-          transform: translate(-50%, -50%) scale(1);
+          transform: scale(1);
         }
       }
 
@@ -253,15 +253,15 @@ GAME_HTML = """<!DOCTYPE html>
         <!-- Center Combo Display -->
         <div
           id="combo-overlay"
-          class="pointer-events-none absolute top-[15%] left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 text-center opacity-0 transition-opacity duration-150"
+          class="pointer-events-none absolute top-[15%] left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 flex flex-col items-center justify-center text-center opacity-0 transition-opacity duration-150"
         >
-          <div id="combo-count" class="font-orbitron text-5xl sm:text-6xl font-black text-white drop-shadow-[0_0_16px_rgba(6,182,212,0.8)]">
+          <div id="combo-count" class="font-orbitron text-5xl sm:text-6xl font-black leading-none text-white drop-shadow-[0_0_16px_rgba(6,182,212,0.8)]">
             0
           </div>
-          <div id="combo-label" class="font-orbitron text-[11px] font-extrabold tracking-[0.28em] text-cyan-300 uppercase mt-0.5">
+          <div id="combo-label" class="font-orbitron text-[11px] font-extrabold leading-none tracking-[0.28em] pl-[0.28em] text-cyan-300 uppercase mt-1">
             COMBO
           </div>
-          <div id="combo-tier-badge" class="hidden mt-1 px-2.5 py-0.5 rounded-full text-[10px] font-orbitron font-black tracking-widest uppercase">
+          <div id="combo-tier-badge" class="hidden mt-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-orbitron font-black tracking-widest uppercase">
             FEVER x2
           </div>
         </div>
@@ -1567,6 +1567,7 @@ GAME_HTML = """<!DOCTYPE html>
       }
 
       function bindLaneControls() {
+        // Ensure Streamlit iframe captures keyboard focus immediately on interaction
         window.addEventListener("pointerdown", () => {
           window.focus();
         });
@@ -1755,6 +1756,7 @@ GAME_HTML = """<!DOCTYPE html>
               applyJudgment("PERFECT", l, true);
             }
           }
+
           // Spawn, Position & Despawn Notes
           for (let i = 0; i < notes.length; i++) {
             const n = notes[i];
