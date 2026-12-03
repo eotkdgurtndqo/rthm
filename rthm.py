@@ -286,8 +286,8 @@ GAME_HTML = """<!DOCTYPE html>
       </div>
 
       <!-- On-Screen Touch Controls (4 Distinct Neon Colors: Cyan, Pink, Emerald, Amber) -->
-      <div class="z-20 w-full flex justify-center bg-slate-950 border-t border-slate-800 px-3 sm:px-6 py-3">
-        <div class="w-full max-w-5xl grid grid-cols-4 gap-3 sm:gap-4">
+      <div class="z-20 w-full bg-slate-950 border-t border-slate-800 px-2 sm:px-3 py-2.5">
+        <div class="w-full grid grid-cols-4 gap-2 sm:gap-2.5">
           <button id="btn-0" class="touch-btn w-full h-16 sm:h-20 rounded-2xl bg-slate-900 border-2 border-cyan-500/70 text-cyan-400 shadow-[0_0_16px_rgba(6,182,212,0.35)] font-orbitron font-black text-2xl sm:text-3xl flex items-center justify-center transition-transform">
             Q
           </button>
@@ -475,52 +475,52 @@ GAME_HTML = """<!DOCTYPE html>
 
       const DIFFICULTY_SETTINGS = {
         "VERY EASY": {
-          speed: 22,
+          speed: 19,
           stepBeats: 1.0,
-          noteProb: 0.72,
+          noteProb: 0.56,
           doubleProb: 0.0,
-          holdChance: 0.05,
+          holdChance: 0.04,
           techPatternChance: 0.0,
           color: "#38bdf8",
           badgeBg: "rgba(56, 189, 248, 0.18)",
         },
         EASY: {
-          speed: 26,
-          stepBeats: 0.5,
-          noteProb: 0.65,
-          doubleProb: 0.06,
-          holdChance: 0.08,
+          speed: 22,
+          stepBeats: 0.75,
+          noteProb: 0.62,
+          doubleProb: 0.02,
+          holdChance: 0.06,
           techPatternChance: 0.0,
           color: "#34d399",
           badgeBg: "rgba(52, 211, 153, 0.18)",
         },
         NORMAL: {
-          speed: 31,
+          speed: 25,
           stepBeats: 0.5,
-          noteProb: 0.82,
-          doubleProb: 0.14,
-          holdChance: 0.1,
+          noteProb: 0.64,
+          doubleProb: 0.06,
+          holdChance: 0.08,
           techPatternChance: 0.0,
           color: "#fbbf24",
           badgeBg: "rgba(251, 191, 36, 0.18)",
         },
         HARD: {
-          speed: 36,
-          stepBeats: 0.375,
-          noteProb: 0.84,
-          doubleProb: 0.22,
-          holdChance: 0.12,
+          speed: 29,
+          stepBeats: 0.5,
+          noteProb: 0.76,
+          doubleProb: 0.12,
+          holdChance: 0.1,
           techPatternChance: 0.0,
           color: "#f43f5e",
           badgeBg: "rgba(244, 63, 94, 0.18)",
         },
         EXPERT: {
-          speed: 42,
-          stepBeats: 0.25,
-          noteProb: 0.88,
-          doubleProb: 0.3,
-          holdChance: 0.14,
-          techPatternChance: 0.34,
+          speed: 33,
+          stepBeats: 0.375,
+          noteProb: 0.8,
+          doubleProb: 0.18,
+          holdChance: 0.12,
+          techPatternChance: 0.18,
           color: "#c084fc",
           badgeBg: "rgba(192, 132, 252, 0.22)",
         },
